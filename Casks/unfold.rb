@@ -7,6 +7,8 @@ cask "unfold" do
   desc "A utility app to quickview folders, archives, code, and more."
   homepage "https://flew.gg/unfold"
 
+  disable! date: "2027-01-31", because: "is now downloaded from https://flew.gg/unfold and updates itself"
+
   auto_updates true
 
   app "Unfold.app"

@@ -7,6 +7,8 @@ cask "shear" do
   desc "Cut and paste files in Finder using Windows/Linux like shorcuts"
   homepage "https://flew.gg/shear"
 
+  disable! date: "2027-01-31", because: "is now downloaded from https://flew.gg/shear and updates itself"
+
   auto_updates true
 
   app "Shear.app"

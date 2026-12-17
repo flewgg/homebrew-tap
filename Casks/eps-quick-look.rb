@@ -7,6 +7,8 @@ cask "eps-quick-look" do
   desc "Quick Look preview extension for EPS files"
   homepage "https://flew.gg/eps-quick-look"
 
+  disable! date: "2027-01-31", because: "is now downloaded from https://flew.gg/eps-quick-look and updates itself"
+
   auto_updates true
 
   app "EPS Quick Look.app"
