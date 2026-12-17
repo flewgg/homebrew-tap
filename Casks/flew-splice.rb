@@ -12,7 +12,7 @@ cask "flew-splice" do
     strategy :sparkle, &:short_version
   end
 
-  disable! date: "2027-01-31", because: "is now downloaded from https://flew.gg/splice and updates itself"
+  disable! date: "2026-12-16", because: "is now downloaded from https://flew.gg/splice and updates itself"
 
   auto_updates true
   depends_on macos: :tahoe
